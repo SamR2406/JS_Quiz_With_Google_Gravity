@@ -54,10 +54,4 @@ Cosmic Science Challenge is a browser-based quiz that blends playful sci-fi vibe
 - Vanilla JavaScript (ES modules not required, but `type="module"` enables clean imports)
 - No external build tooling or dependencies
 
-## Roadmap Ideas
-- Add categories or difficulty levels for replayability.
-- Track attempts and streaks using localStorage.
-- Record high scores or invite friends via shareable links.
 
-## License
-No license has been provided. If you plan to share or commercialize the project, consider adding a license that fits your needs (MIT, Apache-2.0, etc.).
